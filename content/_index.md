@@ -28,6 +28,6 @@ date_format = "%F"
 
 Hi, welcome. I am collecting thoughts on computer, music and various other interesting things here. 
 
-I like Elixir, Clojure, Rust and Haskell.
+I like Elixir, Rust, Lisp, Ocaml and Haskell.
 
 In 2025 I was converted to a Nix enjoyer. I have since replaced Homebrew on Mac with Nix, and Windows on my gaming desktop with NixOS.
