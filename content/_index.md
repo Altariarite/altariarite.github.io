@@ -8,8 +8,8 @@ lang = 'en'
 footer = false
 
 # If you don't want to display id/bio/avatar, simply comment out that line
-# name = ""
-# id = "altariarite"
+name = ""
+id = ""
 bio = "心斋坐忘，至人己无"
 # avatar = "img/avatar.webp"
 links = [
