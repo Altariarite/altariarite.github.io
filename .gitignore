@@ -1,1 +1,4 @@
 .lsp/
+/public/
+/result
+/result-*/
