@@ -3,5 +3,8 @@
 }:
 
 pkgs.mkShellNoCC {
-  packages = [ pkgs.zola ];
+  packages = [
+    pkgs.zola
+    pkgs.autocorrect
+  ];
 }

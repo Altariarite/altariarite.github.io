@@ -1,0 +1,14 @@
+rules:
+  spellcheck: 1
+
+textRules:
+  我的2026: 0
+
+spellcheck:
+  words:
+    - NixOS
+    - Elixir
+    - Rust
+    - Prolog
+    - Common Lisp
+    - Zola

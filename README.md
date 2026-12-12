@@ -21,6 +21,13 @@ Build the same site that CI builds:
 nix-build
 ```
 
+Lint or format Chinese/English typography with AutoCorrect:
+
+```sh
+nix-shell --run 'autocorrect --lint content/'
+nix-shell --run 'autocorrect --fix content/'
+```
+
 The generated site is available in `result/`. No global Zola installation is
 needed. A newer global Zola can have incompatible template syntax, so use the
 Nix commands above for this site.

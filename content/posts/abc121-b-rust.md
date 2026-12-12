@@ -54,7 +54,7 @@ fn main() {
 }
 ```
 
-With rust I have to consider which arguments need `&`, `.iter()` and `.sum::<i32>`. I'm sure later I will have more problem related to memory and type. How do people get this right the first time?
+With Rust I have to consider which arguments need `&`, `.iter()` and `.sum::<i32>`. I'm sure later I will have more problem related to memory and type. How do people get this right the first time?
 
 With `cargo-compete`, the feedback loop is short:
 
