@@ -1,2 +1,31 @@
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ee80e0a9b9df4ce6b21ec775752276f8"}'></script>
 <script defer src="{{ get_url(path='js/views.js') }}"></script>
+<style>
+  .reaction {
+    font-size: 0.95em;
+    gap: 10px;
+  }
+  .reaction button {
+    padding: 0.45em 0.9em;
+    gap: 6px;
+    border: 1px solid var(--text-decoration-color);
+    border-radius: 999px;
+    background: var(--primary-decoration-color);
+    color: var(--text-color);
+    transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.1s ease;
+  }
+  .reaction button:hover {
+    border-color: var(--primary-color);
+    background: var(--primary-pale-color);
+    transform: translateY(-1px);
+  }
+  .reaction button:active {
+    transform: scale(0.96);
+  }
+  .reaction button.reacted {
+    border-color: var(--primary-color);
+    background: var(--primary-pale-color);
+    color: var(--primary-color);
+    font-weight: 600;
+  }
+</style>
